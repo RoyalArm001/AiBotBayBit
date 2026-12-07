@@ -1,0 +1,10 @@
+{
+  "version": "6.5.0",
+  "tag": "v6.5.0",
+  "repo": "RoyalArm001/AiBotBayBit",
+  "notes": "Apaga Trading Bot v6.5.0 - Precision Small-Account Calibration, Command Center UI & Git Cross-OS Updater",
+  "win": "https://github.com/RoyalArm001/AiBotBayBit/releases/download/v6.5.0/Apaga-Setup-v6.5.0-win-x64.exe",
+  "linux": "https://github.com/RoyalArm001/AiBotBayBit/releases/download/v6.5.0/Apaga-Setup-v6.5.0-linux-amd64.deb",
+  "android": "https://github.com/RoyalArm001/AiBotBayBit/releases/download/v6.5.0/Apaga-v6.5.0-debug.apk",
+  "updatedAt": "2026-12-07T15:45:28.972Z"
+}

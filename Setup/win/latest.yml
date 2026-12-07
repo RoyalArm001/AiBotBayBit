@@ -1,0 +1,8 @@
+version: 6.5.0
+files:
+  - url: Apaga-Setup-v6.5.0-win-x64.exe
+    sha512: ohw89t1MVPKADdujxkN6ijXXM86FP7vawCAeyCWn+RJPpWauNNGLDs0NH8JuWnGwvW5UHVveAwEtTZZMwiz4dQ==
+    size: 104127132
+path: Apaga-Setup-v6.5.0-win-x64.exe
+sha512: ohw89t1MVPKADdujxkN6ijXXM86FP7vawCAeyCWn+RJPpWauNNGLDs0NH8JuWnGwvW5UHVveAwEtTZZMwiz4dQ==
+releaseDate: '2026-12-07T15:42:41.923Z'

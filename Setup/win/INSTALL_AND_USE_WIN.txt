@@ -1,0 +1,24 @@
+====================================================================
+APAGA v6.5.0 — WINDOWS x64 SETUP INSTALLATION & WORKSPACE GUIDE
+====================================================================
+1. Install using the Setup Installer ONLY:
+   Run `Apaga-Setup-v6.5.0-win-x64.exe`
+
+2. Clean Separation Between Program Folder & Persistent Workspace:
+   - Program Binaries Folder (replaced automatically on updates):
+       %LOCALAPPDATA%\Programs\Apaga\
+   - Persistent Workspace & Storage Folder (NEVER deleted on updates):
+       %APPDATA%\Apaga\Workspace\
+         ├── config\    (strategy settings, encrypted Bybit API keys)
+         ├── database\  (apaga-trading.db SQLite trades & risk events)
+         ├── logs\      (apaga-bot.log engine logs)
+         ├── backups\   (automatic snapshots before version upgrades)
+         └── updates\   (staged installers for safe exit-time updates)
+
+3. Automatic Clean Upgrades:
+   - Running any newer `Apaga-Setup-vX.Y.Z-win-x64.exe` (or installing via
+     the built-in Auto-Updater) automatically detects the old installed
+     version, cleanly removes the old program binaries, installs the new
+     version, creates a backup in `backups/`, and preserves 100% of your
+     profiles, encrypted API keys, settings, and SQLite trade history.
+====================================================================

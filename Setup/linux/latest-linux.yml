@@ -1,0 +1,8 @@
+version: 6.5.0
+files:
+  - url: Apaga-Setup-v6.5.0-linux-amd64.deb
+    sha512: ZHc9ItM2TrtQqV1dkAEIKw60kICYvyLqbGIKtRVsmMlwWjlIP9P2JFQBDIbVExybkfQLs1RyXnDtmnMOF0IZ2Q==
+    size: 114615750
+path: Apaga-Setup-v6.5.0-linux-amd64.deb
+sha512: ZHc9ItM2TrtQqV1dkAEIKw60kICYvyLqbGIKtRVsmMlwWjlIP9P2JFQBDIbVExybkfQLs1RyXnDtmnMOF0IZ2Q==
+releaseDate: '2026-12-07T15:43:33.000Z'

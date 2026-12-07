@@ -1,0 +1,22 @@
+====================================================================
+APAGA v6.5.0 — LINUX x64 (.DEB) SETUP INSTALLATION & WORKSPACE GUIDE
+====================================================================
+1. Install the Debian package:
+     sudo apt install ./Apaga-Setup-v6.5.0-linux-amd64.deb
+   (Upgrading with any newer .deb replaces `/opt/Apaga/` automatically).
+
+2. Launch "Apaga Trading Bot" from your Applications menu.
+
+3. Separate Persistent Workspace & Storage (NEVER erased on upgrades):
+     ~/.config/Apaga/Workspace/
+       ├── config/    (strategy settings, encrypted Bybit API keys)
+       ├── database/  (apaga-trading.db SQLite trades & risk events)
+       ├── logs/      (apaga-bot.log engine logs)
+       ├── backups/   (automatic pre-upgrade snapshots)
+       └── updates/   (staged .deb packages downloaded from Git)
+
+4. Automatic Git Updates:
+   - Linked to `RoyalArm001/AiBotBayBit` via DebUpdater (`latest-linux.yml`)
+     and `update-manifest.json` (`git` main fallback), installing cleanly
+     on quit without interrupting open positions.
+====================================================================
