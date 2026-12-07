@@ -1,0 +1,10 @@
+{
+  "version": "6.3.1",
+  "tag": "v6.3.1",
+  "repo": "RoyalArm001/AiBotBayBit",
+  "notes": "Apaga Trading Bot v6.3.1 - Auto-Trade selector, Isolated Workspace & Git Cross-OS Updater",
+  "win": "https://github.com/RoyalArm001/AiBotBayBit/releases/download/v6.3.1/Apaga-Setup-v6.3.1-win-x64.exe",
+  "linux": "https://github.com/RoyalArm001/AiBotBayBit/releases/download/v6.3.1/Apaga-Setup-v6.3.1-linux-amd64.deb",
+  "android": "https://github.com/RoyalArm001/AiBotBayBit/releases/download/v6.3.1/Apaga-v6.3.1-debug.apk",
+  "updatedAt": "2026-12-07T08:27:35.729Z"
+}
