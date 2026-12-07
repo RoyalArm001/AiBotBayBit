@@ -1,0 +1,23 @@
+====================================================================
+APAGA v6.5.1 — ANDROID MOBILE (.APK) BUILD & GIT AUTO-UPDATE GUIDE
+====================================================================
+The native Capacitor Android project is prepared and synced in `android/`.
+
+To compile the `.apk` on any machine with JDK 17 + Android SDK installed:
+  npm run build:apk:debug   -> outputs Setup/android/Apaga-v6.5.1-debug.apk
+  npm run build:apk         -> outputs Setup/android/Apaga-v6.5.1-release-unsigned.apk
+
+Alternatively, push to GitHub Actions (`.github/workflows/build-installers.yml`)
+to compile & attach `Apaga-v6.5.1-debug.apk` cleanly to GitHub Releases.
+
+Automatic Git Updates on Android:
+  - On launch & via "Check Updates", the Android app checks BOTH GitHub
+    Releases (`RoyalArm001/AiBotBayBit/releases/latest`) AND `update-manifest.json`
+    on the `main` branch, providing a one-tap APK download button inside the modal.
+
+Connecting Mobile App to Your Bot:
+1. On your Desktop or Linux VPS Apaga settings, enable:
+   "Enable LAN / Mobile APK Monitoring Server (0.0.0.0:8765)"
+2. Open the Android app -> "API & Risk Setup" -> enter `http://<YOUR_PC_OR_VPS_IP>:8765`
+   and your optional Bearer Token -> tap "Connect & Sync".
+====================================================================
